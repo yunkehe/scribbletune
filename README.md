@@ -39,3 +39,5 @@ const scribble = require('scribbletune/browser');
 This will provide the same API but augment it a bit to support browser based functionality.
 
 Visit [scribbletune.com](https://scribbletune.com) for documentation, tutorials and examples! Listen to music generated with Scribbletune on [Soundcloud](https://soundcloud.com/scribbletune).
+
+<!-- Test comment for dummy PR verification -->
